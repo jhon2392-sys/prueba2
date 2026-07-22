@@ -1,0 +1,42 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nueva Interfaz - Glassmorphism</title>
+    
+    <!-- Enlace a tu archivo CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body> 
+
+    <div class="card">
+        <h2>¡Regístrate!</h2>
+        <p>Crea tu cuenta para continuar</p>
+
+        <div class="form-grid">
+            <input type="text" id="nombres" placeholder="Nombre(s)" autocomplete="given-name">
+            <input type="text" id="apellidos" placeholder="Apellidos" autocomplete="family-name">
+        </div>
+
+        <input type="date" id="fechaNacimiento" title="Fecha de nacimiento">
+        
+        <input type="email" id="correo" placeholder="Correo electrónico" autocomplete="email">
+        
+        <div class="form-grid">
+            <input type="text" id="codigoPostal" placeholder="Código postal" autocomplete="postal-code">
+            <input type="tel" id="telefono" placeholder="Número de teléfono" autocomplete="tel">
+        </div>
+
+        <input type="password" id="contrasena" placeholder="Contraseña">
+
+        <button onclick="registrar()">Registrarte</button>
+        
+        <div id="resultado"></div>
+    </div>
+
+    <!-- Enlace a tu archivo JavaScript -->
+    <script src="js/script.js"></script>
+</body>
+</html>
